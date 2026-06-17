@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fisio Nueva Vida - Pacientes</title>
+    <link rel="stylesheet" href="Styles/pacientes.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <i data-lucide="activity" class="logo-icon"></i>
+                <span>Fisio Nueva Vida</span>
+            </div>
+        </div>
+        <nav class="nav-center">
+            <a href="#" class="nav-item"><i data-lucide="layout-dashboard"></i> Dashboard</a>
+            <a href="#" class="nav-item active"><i data-lucide="users"></i> Pacientes</a>
+            <a href="#" class="nav-item"><i data-lucide="calendar"></i> Agenda</a>
+            <a href="#" class="nav-item"><i data-lucide="user-cog"></i> Fisioterapeutas</a>
+            <a href="#" class="nav-item"><i data-lucide="credit-card"></i> Pagos</a>
+            <a href="#" class="nav-item"><i data-lucide="bar-chart-3"></i> Reportes</a>
+        </nav>
+        <div class="nav-right">
+            <button class="btn-notification">
+                <i data-lucide="bell"></i>
+                <span class="badge-dot"></span>
+            </button>
+            <div class="user-profile">
+                <div class="user-info">
+                    <span class="username">Admin Usuario</span>
+                    <span class="user-role">Administrador</span>
+                </div>
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Avatar" class="avatar">
+            </div>
+        </div>
+    </header>
+
+    <main class="page-container">
+        
+        <section class="page-header">
+            <h1>Pacientes</h1>
+            <p>Gestiona la base de datos de pacientes y su historial clínico.</p>
+        </section>
+
+        <section class="action-bar">
+            <div class="action-left">
+                <div class="search-wrapper">
+                    <i data-lucide="search" class="search-icon"></i>
+                    <input type="text" placeholder="Buscar por nombre, DNI o patología...">
+                </div>
+                <button class="btn-filter">
+                    <i data-lucide="sliders-horizontal"></i> Filtros
+                </button>
+            </div>
+            <div class="action-right">
+                <button class="btn-export" title="Exportar">
+                    <i data-lucide="download"></i>
+                </button>
+                <button class="btn-primary">
+                    <i data-lucide="plus"></i> Nuevo Paciente
+                </button>
+            </div>
+        </section>
+
+        <section class="table-card">
+            <div class="table-responsive">
+                <table class="patients-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 30%;">
+                                <div class="th-sort">Paciente <i data-lucide="arrow-up-down"></i></div>
+                            </th>
+                            <th>Edad</th>
+                            <th>Teléfono</th>
+                            <th>Última Cita</th>
+                            <th>Estado</th>
+                            <th style="text-align: right; padding-right: 24px;">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Carlos" class="patient-avatar">
+                                    <span class="patient-name">Carlos Martínez</span>
+                                </div>
+                            </td>
+                            <td>42 años</td>
+                            <td class="text-muted">+34 612 345 678</td>
+                            <td>12 Oct 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Elena" class="patient-avatar">
+                                    <span class="patient-name">Elena Rodríguez</span>
+                                </div>
+                            </td>
+                            <td>28 años</td>
+                            <td class="text-muted">+34 622 987 654</td>
+                            <td>05 Oct 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Miguel" class="patient-avatar">
+                                    <span class="patient-name">Miguel Ángel Ruiz</span>
+                                </div>
+                            </td>
+                            <td>55 años</td>
+                            <td class="text-muted">+34 655 444 333</td>
+                            <td>20 Sep 2024</td>
+                            <td><span class="status-badge inactivo">Inactivo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100" alt="Sofía" class="patient-avatar">
+                                    <span class="patient-name">Sofía López</span>
+                                </div>
+                            </td>
+                            <td>34 años</td>
+                            <td class="text-muted">+34 600 111 222</td>
+                            <td>14 Oct 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100" alt="Javier" class="patient-avatar">
+                                    <span class="patient-name">Javier Gómez</span>
+                                </div>
+                            </td>
+                            <td>61 años</td>
+                            <td class="text-muted">+34 688 777 999</td>
+                            <td>30 Sep 2024</td>
+                            <td><span class="status-badge inactivo">Inactivo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100" alt="Lucía" class="patient-avatar">
+                                    <span class="patient-name">Lucía Fernández</span>
+                                </div>
+                            </td>
+                            <td>31 años</td>
+                            <td class="text-muted">+34 611 222 333</td>
+                            <td>18 Oct 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=100" alt="Diego" class="patient-avatar">
+                                    <span class="patient-name">Diego Delgado</span>
+                                </div>
+                            </td>
+                            <td>45 años</td>
+                            <td class="text-muted">+34 633 444 555</td>
+                            <td>11 Oct 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100" alt="María" class="patient-avatar">
+                                    <span class="patient-name">María Torres</span>
+                                </div>
+                            </td>
+                            <td>38 años</td>
+                            <td class="text-muted">+34 677 888 999</td>
+                            <td>02 Oct 2024</td>
+                            <td><span class="status-badge inactivo">Inactivo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=100" alt="Alejandro" class="patient-avatar">
+                                    <span class="patient-name">Alejandro Sanz</span>
+                                </div>
+                            </td>
+                            <td>50 años</td>
+                            <td class="text-muted">+34 644 555 666</td>
+                            <td>25 Sep 2024</td>
+                            <td><span class="status-badge activo">Activo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="patient-cell">
+                                    <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?w=100" alt="Carmen" class="patient-avatar">
+                                    <span class="patient-name">Carmen Ortiz</span>
+                                </div>
+                            </td>
+                            <td>67 años</td>
+                            <td class="text-muted">+34 622 333 444</td>
+                            <td>15 Sep 2024</td>
+                            <td><span class="status-badge inactivo">Inactivo</span></td>
+                            <td style="text-align: right; padding-right: 24px;">
+                                <button class="btn-row-action"><i data-lucide="more-vertical"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="pagination-container">
+            <div class="pagination-info">
+                Mostrando 10 de 128 pacientes
+            </div>
+            <div class="pagination-controls">
+                <button class="btn-page">Anterior</button>
+                <button class="btn-page page-number active">1</button>
+                <button class="btn-page page-number">2</button>
+                <button class="btn-page page-number">3</button>
+                <button class="btn-page">Siguiente</button>
+            </div>
+        </section>
+
+        <footer class="main-footer">
+            <a href="#" class="logout-link"><i data-lucide="log-out"></i> Cerrar Sesión</a>
+            <p class="copyright">© 2026 Fisio Nueva Vida. Todos los derechos reservados.</p>
+            <div class="footer-policies">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Soporte</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
